@@ -325,11 +325,11 @@
     <h2 data-i18n="whoTitle">Quem está gerando (opcional)</h2>
     <p class="hint" data-i18n="whoHint">Fica registrado no relatório junto com o resultado (data, hora, nome, matrícula, setor, unidade e função), só pra manter um histórico de quem fez cada geração. Não é obrigatório.</p>
     <div class="grid3">
-      <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="whoName">Nome (colaborador ou cliente)</label><input type="text" id="whoName" data-i18n-ph="whoNamePh" placeholder="ex.: Maria Souza" maxlength="120"></div>
-      <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="whoMatricula">Matrícula</label><input type="text" id="whoMatricula" data-i18n-ph="whoMatriculaPh" placeholder="ex.: 20231234" maxlength="60"></div>
-      <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="whoSector">Setor</label><input type="text" id="whoSector" data-i18n-ph="whoSectorPh" placeholder="ex.: Recursos Humanos" maxlength="120"></div>
-      <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="whoUnidade">Unidade</label><input type="text" id="whoUnidade" data-i18n-ph="whoUnidadePh" placeholder="ex.: Matriz - São Paulo" maxlength="120"></div>
-      <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="whoRole">Função</label><input type="text" id="whoRole" data-i18n-ph="whoRolePh" placeholder="ex.: Analista de RH" maxlength="120"></div>
+      <div><label for="whoName" style="font-size:.82rem;color:var(--dim)" data-i18n="whoName">Nome (colaborador ou cliente)</label><input type="text" id="whoName" data-i18n-ph="whoNamePh" placeholder="ex.: Maria Souza" maxlength="120"></div>
+      <div><label for="whoMatricula" style="font-size:.82rem;color:var(--dim)" data-i18n="whoMatricula">Matrícula</label><input type="text" id="whoMatricula" data-i18n-ph="whoMatriculaPh" placeholder="ex.: 20231234" maxlength="60"></div>
+      <div><label for="whoSector" style="font-size:.82rem;color:var(--dim)" data-i18n="whoSector">Setor</label><input type="text" id="whoSector" data-i18n-ph="whoSectorPh" placeholder="ex.: Recursos Humanos" maxlength="120"></div>
+      <div><label for="whoUnidade" style="font-size:.82rem;color:var(--dim)" data-i18n="whoUnidade">Unidade</label><input type="text" id="whoUnidade" data-i18n-ph="whoUnidadePh" placeholder="ex.: Matriz - São Paulo" maxlength="120"></div>
+      <div><label for="whoRole" style="font-size:.82rem;color:var(--dim)" data-i18n="whoRole">Função</label><input type="text" id="whoRole" data-i18n-ph="whoRolePh" placeholder="ex.: Analista de RH" maxlength="120"></div>
     </div>
   </section>
 
@@ -355,7 +355,7 @@
 
       <div id="tableOpts" class="is-hidden">
         <div class="field is-hidden" id="sheetField">
-          <label data-i18n="sheet">Aba da planilha</label>
+          <label for="sheet" data-i18n="sheet">Aba da planilha</label>
           <select id="sheet"></select>
           <label class="check" style="margin-top:8px"><input type="checkbox" id="allSheets"> <span data-i18n="allSheets">Criar uma pasta para cada aba (usa todas as abas)</span></label>
         </div>
@@ -366,16 +366,16 @@
           <p class="hint" data-i18n="nameColsHint">Marque uma ou mais. Serão juntadas na ordem em que aparecem aqui (use ▲▼ pra mudar a ordem), com o separador abaixo.</p>
         </div>
         <div class="grid2">
-          <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="sep">Separador entre as colunas</label><input type="text" id="separator" value=" - " maxlength="8">
+          <div><label for="separator" style="font-size:.82rem;color:var(--dim)" data-i18n="sep">Separador entre as colunas</label><input type="text" id="separator" value=" - " maxlength="8">
             <p class="hint" data-i18n="sepHint">Fica entre os valores das colunas marcadas acima. Ex.: com "&nbsp;-&nbsp;", o nome vira "João Silva - 20231234".</p>
           </div>
-          <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="groupBy">Agrupar em pastas por</label>
+          <div><label for="groupColumn" style="font-size:.82rem;color:var(--dim)" data-i18n="groupBy">Agrupar em pastas por</label>
             <select id="groupColumn"><option value="" data-i18n="groupNone">Nenhum (tudo no mesmo nível)</option></select>
             <p class="hint" data-i18n="groupByHint">Cria uma subpasta pra cada valor dessa coluna, e a pasta de cada nome fica dentro dela. Ex.: agrupando por "Turma", vira Turma A/João, Turma A/Maria, Turma B/Carlos.</p>
           </div>
         </div>
         <div class="grid2 is-hidden" id="groupColumn2Wrap">
-          <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="groupBy2">E também por (2º nível, opcional)</label>
+          <div><label for="groupColumn2" style="font-size:.82rem;color:var(--dim)" data-i18n="groupBy2">E também por (2º nível, opcional)</label>
             <select id="groupColumn2"><option value="" data-i18n="groupNone2">Nenhum</option></select>
             <p class="hint" data-i18n="groupBy2Hint">Cria mais um nível de subpasta dentro do primeiro. Ex.: agrupando por "Cidade" e depois por "Setor", vira Cidade/Setor/Nome.</p>
           </div>
@@ -386,7 +386,7 @@
     </div>
 
     <div class="field">
-      <label data-i18n="subdir">Agrupar tudo dentro de uma pasta (opcional)</label>
+      <label for="subdir" data-i18n="subdir">Agrupar tudo dentro de uma pasta (opcional)</label>
       <input type="text" id="subdir" data-i18n-ph="subdirPh" placeholder="ex.: Turma A 2026">
       <p class="hint" data-i18n="subdirHint">Todas as pastas criadas ficam dentro dessa pasta-mãe, em vez de soltas. Útil pra organizar tudo junto num só lugar.</p>
     </div>
@@ -418,14 +418,14 @@
     <summary data-i18n="adv">Opções avançadas</summary>
     <div class="body">
       <div class="grid3">
-        <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="prefix">Prefixo em cada pasta</label><input type="text" id="prefix" data-i18n-ph="prefixPh" placeholder="ex.: Aluno ">
+        <div><label for="prefix" style="font-size:.82rem;color:var(--dim)" data-i18n="prefix">Prefixo em cada pasta</label><input type="text" id="prefix" data-i18n-ph="prefixPh" placeholder="ex.: Aluno ">
           <p class="hint" data-i18n="prefixHint">Entra antes do nome em toda pasta. Ex.: prefixo "Aluno " + nome "João" = pasta "Aluno João".</p>
         </div>
-        <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="letterCase">Maiúsculas / minúsculas</label>
+        <div><label for="letterCase" style="font-size:.82rem;color:var(--dim)" data-i18n="letterCase">Maiúsculas / minúsculas</label>
           <select id="letterCase"><option value="" data-i18n="caseKeep">Manter como está</option><option value="upper" data-i18n="caseUpper">MAIÚSCULAS</option><option value="lower" data-i18n="caseLower">minúsculas</option></select>
           <p class="hint" data-i18n="letterCaseHint">Só muda a caixa das letras do nome, não mexe no prefixo nem no separador.</p>
         </div>
-        <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="sortOrder">Ordenar lista</label>
+        <div><label for="sortOrder" style="font-size:.82rem;color:var(--dim)" data-i18n="sortOrder">Ordenar lista</label>
           <select id="sortOrder"><option value="" data-i18n="sortKeep">Ordem original</option><option value="az" data-i18n="sortAz">A → Z</option><option value="za" data-i18n="sortZa">Z → A</option></select>
           <p class="hint" data-i18n="sortOrderHint">Reordena os nomes antes de gerar (não afeta agrupamento nem numeração por grupo).</p>
         </div>
@@ -433,11 +433,11 @@
       <label class="check"><input type="checkbox" id="number"> <span data-i18n="number">Numerar as pastas (001, 002, 003…)</span></label>
       <p class="hint" data-i18n="numberHint">Acrescenta um número antes do nome de cada pasta, na ordem em que aparecem na lista. Ex.: "001 - João", "002 - Maria".</p>
       <div class="grid2 is-hidden" id="numberOpts">
-        <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="numStart">Começar em</label><input type="number" id="numStart" value="1" min="0"></div>
-        <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="numDigits">Dígitos</label><select id="numPad"><option value="0">1, 2, 3</option><option value="2">01, 02</option><option value="3" selected>001, 002</option><option value="4">0001</option></select></div>
+        <div><label for="numStart" style="font-size:.82rem;color:var(--dim)" data-i18n="numStart">Começar em</label><input type="number" id="numStart" value="1" min="0"></div>
+        <div><label for="numPad" style="font-size:.82rem;color:var(--dim)" data-i18n="numDigits">Dígitos</label><select id="numPad"><option value="0">1, 2, 3</option><option value="2">01, 02</option><option value="3" selected>001, 002</option><option value="4">0001</option></select></div>
       </div>
       <div>
-        <label style="font-size:.82rem;color:var(--dim)" data-i18n="template">Modelo de subpasta</label>
+        <label for="template" style="font-size:.82rem;color:var(--dim)" data-i18n="template">Modelo de subpasta</label>
         <input type="text" id="template" data-i18n-ph="templatePh" placeholder="ex.: {nome}/Documentos  ou  Turma A/{nome}">
         <p class="hint" data-i18n="templateHint" data-i18n-html>Use <code>{nome}</code> onde o nome deve entrar. Barras <code>/</code> criam subníveis.</p>
       </div>
@@ -507,16 +507,16 @@
       <div class="body">
         <p class="hint" data-i18n="rnBatchHint">Aplica em todas as subpastas encontradas de uma vez. Só preenche o campo "De → Para" acima - confira e clique em "Pré-visualizar" antes de renomear de verdade.</p>
         <div class="grid2">
-          <div><label style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchPrefix">Adicionar prefixo em todas</label><input type="text" id="rnBatchPrefixInput" data-i18n-ph="rnBatchPrefixPh" placeholder="ex.: Turma A - "></div>
+          <div><label for="rnBatchPrefixInput" style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchPrefix">Adicionar prefixo em todas</label><input type="text" id="rnBatchPrefixInput" data-i18n-ph="rnBatchPrefixPh" placeholder="ex.: Turma A - "></div>
           <div><button type="button" class="btn ghost sm" id="rnBatchPrefixBtn" style="margin-top:19px" data-i18n="rnBatchApply">Gerar</button></div>
         </div>
         <div class="grid2">
           <div>
-            <label style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchFind">Trocar texto em todas</label>
+            <label for="rnBatchFind" style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchFind">Trocar texto em todas</label>
             <input type="text" id="rnBatchFind" data-i18n-ph="rnBatchFindPh" placeholder="ex.: espaço (deixe em branco pra representar espaço)">
           </div>
           <div>
-            <label style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchReplace">Por</label>
+            <label for="rnBatchReplace" style="font-size:.82rem;color:var(--dim)" data-i18n="rnBatchReplace">Por</label>
             <input type="text" id="rnBatchReplace" data-i18n-ph="rnBatchReplacePh" placeholder="ex.: -">
           </div>
         </div>
